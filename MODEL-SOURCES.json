@@ -1,0 +1,17 @@
+{
+  "translation": {
+    "repository": "tencent/Hy-MT2-1.8B-GGUF",
+    "revision": "a0c709d9fac510f2c807aa3af52872340dc37a4a",
+    "file": "Hy-MT2-1.8B-Q4_K_M.gguf",
+    "bytes": 1133080448,
+    "sha256": "dc5f44fcf1fa496ee7ad725982c0c8c553a4de00259b53af84c4b89fb0c06699",
+    "license": "Apache-2.0",
+    "runtime": "ggml-org/llama.cpp b11415, Windows x64 CPU"
+  },
+  "ocr": {
+    "repository": "RapidAI/RapidOCR",
+    "version": "3.9.2",
+    "models": ["PP-OCRv6_det_small.onnx", "PP-OCRv6_rec_small.onnx", "ch_ppocr_mobile_v2.0_cls_mobile.onnx"],
+    "license": "Apache-2.0"
+  }
+}
